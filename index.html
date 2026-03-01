@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Smart AI Use in Schools</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  scroll-behavior:smooth;
+}
+
+body{
+  font-family:'Poppins',sans-serif;
+  background:#f4f7fb;
+  color:#222;
+}
+
+/* NAVBAR */
+header{
+  position:fixed;
+  top:0;
+  width:100%;
+  background:#3A7AFE;
+  color:white;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:15px 50px;
+  z-index:1000;
+  box-shadow:0 5px 15px rgba(0,0,0,0.2);
+}
+
+.logo{
+  font-size:20px;
+  font-weight:700;
+}
+
+nav a{
+  color:white;
+  text-decoration:none;
+  margin-left:25px;
+  font-weight:500;
+  position:relative;
+}
+
+nav a::after{
+  content:'';
+  position:absolute;
+  left:0;
+  bottom:-6px;
+  width:0%;
+  height:2px;
+  background:white;
+  transition:0.3s;
+}
+
+nav a:hover::after{
+  width:100%;
+}
+
+/* HERO */
+.hero{
+  min-height:100vh;
+  background:linear-gradient(135deg,#3A7AFE,#6EA8FF);
+  color:white;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  text-align:center;
+  padding:120px 20px 60px;
+}
+
+.hero-content{
+  max-width:900px;
+  animation:fadeIn 1.5s ease;
+}
+
+.hero h1{
+  font-size:48px;
+  margin-bottom:15px;
+}
+
+.hero p{
+  font-size:18px;
+  opacity:0.9;
+}
+
+.hero-btn{
+  margin-top:25px;
+  display:inline-block;
+  padding:14px 30px;
+  background:white;
+  color:#3A7AFE;
+  border-radius:30px;
+  text-decoration:none;
+  font-weight:600;
+  transition:0.3s;
+  box-shadow:0 5px 15px rgba(0,0,0,0.2);
+}
+
+.hero-btn:hover{
+  transform:translateY(-5px);
+  box-shadow:0 10px 25px rgba(0,0,0,0.3);
+}
+
+/* SECTIONS */
+.section{
+  padding:90px 10%;
+}
+
+.section h2{
+  text-align:center;
+  font-size:36px;
+  margin-bottom:20px;
+}
+
+.section p{
+  text-align:center;
+  max-width:800px;
+  margin:0 auto 40px;
+}
+
+/* CARDS */
+.cards{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+  gap:25px;
+}
+
+.card{
+  background:white;
+  padding:25px;
+  border-radius:15px;
+  box-shadow:0 5px 15px rgba(0,0,0,0.08);
+  transition:0.4s;
+  transform:translateY(30px);
+  opacity:0;
+}
+
+.card.show{
+  transform:translateY(0);
+  opacity:1;
+}
+
+.card:hover{
+  transform:translateY(-10px) scale(1.02);
+  box-shadow:0 15px 30px rgba(0,0,0,0.15);
+}
+
+.card h3{
+  margin-bottom:10px;
+}
+
+/* TOOLS GRID */
+.tools{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+  gap:25px;
+}
+
+/* FOOTER */
+footer{
+  background:#0f172a;
+  color:white;
+  text-align:center;
+  padding:30px 20px;
+  margin-top:60px;
+}
+
+footer p{
+  font-size:14px;
+  opacity:0.8;
+}
+
+/* ANIMATIONS */
+@keyframes fadeIn{
+  from{opacity:0; transform:translateY(30px);}
+  to{opacity:1; transform:translateY(0);}
+}
+
+/* RESPONSIVE */
+@media(max-width:768px){
+  header{
+    flex-direction:column;
+  }
+  nav{
+    margin-top:10px;
+  }
+  .hero h1{
+    font-size:34px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">Smart AI Use in Schools</div>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#about">About AI</a>
+    <a href="#responsible">Responsible Use</a>
+    <a href="#tools">AI Tools</a>
+    <a href="#rules">Guidelines</a>
+  </nav>
+</header>
+
+<!-- HERO -->
+<section class="hero" id="home">
+  <div class="hero-content">
+    <h1>AI is changing how we learn</h1>
+    <p>Learn how to use AI safely, smartly, and responsibly in school — as a tool, not a shortcut.</p>
+    <a href="#about" class="hero-btn">Explore</a>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="section" id="about">
+  <h2>What is AI?</h2>
+  <p>Artificial Intelligence (AI) is technology that can generate text, explain ideas, give feedback, and support learning when used correctly.</p>
+
+  <div class="cards">
+    <div class="card">
+      <h3>Learning Support</h3>
+      <p>AI can help explain topics and give examples when you are confused.</p>
+    </div>
+    <div class="card">
+      <h3>Skill Building</h3>
+      <p>It helps practise writing, maths, research, and problem solving.</p>
+    </div>
+    <div class="card">
+      <h3>Future Skills</h3>
+      <p>Learning AI prepares students for future careers and digital life.</p>
+    </div>
+  </div>
+</section>
+
+<!-- RESPONSIBLE -->
+<section class="section" id="responsible">
+  <h2>Responsible AI Use</h2>
+  <p>Using AI the right way helps learning. Using it the wrong way harms learning.</p>
+
+  <div class="cards">
+    <div class="card">
+      <h3>Good Use</h3>
+      <p>Using AI to understand ideas and improve your own work.</p>
+    </div>
+    <div class="card">
+      <h3>Bad Use</h3>
+      <p>Copying answers and submitting AI work as your own.</p>
+    </div>
+    <div class="card">
+      <h3>Smart Balance</h3>
+      <p>AI supports thinking — it doesn’t replace thinking.</p>
+    </div>
+  </div>
+</section>
+
+<!-- TOOLS -->
+<section class="section" id="tools">
+  <h2>AI Tools in Schools</h2>
+
+  <div class="tools">
+    <div class="card">
+      <h3>ChatGPT</h3>
+      <p>Explains ideas and answers questions.</p>
+      <p><b>Use it for:</b> learning, understanding, practice</p>
+    </div>
+
+    <div class="card">
+      <h3>Grammarly</h3>
+      <p>Improves spelling and grammar.</p>
+      <p><b>Use it for:</b> learning writing skills</p>
+    </div>
+
+    <div class="card">
+      <h3>Khan AI Tutor</h3>
+      <p>Step-by-step learning support.</p>
+      <p><b>Use it for:</b> understanding, not answers</p>
+    </div>
+  </div>
+</section>
+
+<!-- RULES -->
+<section class="section" id="rules">
+  <h2>School Guidelines</h2>
+
+  <div class="cards">
+    <div class="card">
+      <h3>Think First</h3>
+      <p>Try the task yourself before using AI.</p>
+    </div>
+    <div class="card">
+      <h3>Learn, Don’t Copy</h3>
+      <p>Never submit AI answers as your own work.</p>
+    </div>
+    <div class="card">
+      <h3>Follow Rules</h3>
+      <p>Always follow teacher and school AI policies.</p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p>Smart AI Use in Schools | Digital Technologies Inquiry Project</p>
+  <p>© 2026 All Rights Reserved</p>
+</footer>
+
+<script>
+// Scroll animation
+const cards = document.querySelectorAll('.card');
+
+const observer = new IntersectionObserver(entries => {
+  entries.forEach(entry=>{
+    if(entry.isIntersecting){
+      entry.target.classList.add('show');
+    }
+  });
+},{threshold:0.2});
+
+cards.forEach(card=>{
+  observer.observe(card);
+});
+</script>
+
+</body>
+</html>
